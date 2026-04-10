@@ -1,9 +1,5 @@
 # SOC Home Lab — Splunk SIEM & Sysmon Threat Hunting
 
-!Splunk Logo (https://img.shields.io/badge/Splunk-Enterprise-blue) 
-!Sysmon (https://img.shields.io/badge/Sysmon-Endpoint-blue) 
-!Windows (https://img.shields.io/badge/Windows-Event_Logs-green)
-
 A practical Security Operations Center (SOC) home lab built to gain hands-on experience in log ingestion, threat hunting, and blue team operations using Splunk.
 
 ## 🎯 Project Overview
